@@ -1,0 +1,36 @@
+# AI Coder Configuration Template
+# Copy this file to ~/.ai_coder/config.yaml and customize
+
+# Executor settings
+executors:
+  local:
+    # Path to acpx executable (default: searches PATH)
+    acpx_path: "acpx"
+    # Workspace directory
+    workspace: "~/.config/ai-coder/workspace"
+
+  remote:
+    # Remote server host
+    host: ""
+    # SSH user
+    user: "YOUR_USER"
+    # SSH key path
+    ssh_key: "~/.ssh/id_ed25519"
+    # Path to acpx on remote server
+    acpx_path: "/home/YOUR_USER/.nvm/versions/node/v20.20.2/bin/acpx"
+    # SSH known hosts file
+    known_hosts: "~/.ssh/known_hosts"
+
+# Security settings
+security:
+  # Maximum task input length (characters)
+  max_task_length: 10000
+  # Enable audit logging
+  enable_audit: true
+  # Audit log file path
+  audit_log_path: "~/.ai_coder/audit.log"
+
+# Background task settings
+background:
+  # Database path for task storage
+  db_path: "~/.ai_coder/tasks.sqlite3"
